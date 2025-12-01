@@ -1,0 +1,8 @@
+co\edu\udistrital\PatronFactory\model\ReporteHTML.class
+co\edu\udistrital\PatronFactory\model\ReporteExcel.class
+co\edu\udistrital\PatronFactory\model\Reporte.class
+co\edu\udistrital\PatronFactory\AplMain.class
+co\edu\udistrital\PatronFactory\controller\Controller.class
+co\edu\udistrital\PatronFactory\view\View.class
+co\edu\udistrital\PatronFactory\model\ReporteFactory.class
+co\edu\udistrital\PatronFactory\model\ReportePDF.class
